@@ -1,17 +1,9 @@
 {
-  "weekOf": "2026-12-02",
-  "rangeLabel": "26 نوفمبر – 2 ديسمبر 2026",
-  "fetchedAt": "2026-12-02T05:17:57.835Z",
+  "weekOf": "2026-12-03",
+  "rangeLabel": "27 نوفمبر – 3 ديسمبر 2026",
+  "fetchedAt": "2026-12-03T05:22:25.776Z",
   "channel": "https://www.youtube.com/@thmanyahexit",
   "episodes": [
-    {
-      "id": "q2K4h1pD9kU",
-      "title": "هل تحتاج إجازة ولّا أنت كسول بس؟",
-      "program": "وش كنا نقول",
-      "published": "2026-11-25T12:00:22+00:00",
-      "url": "https://www.youtube.com/watch?v=q2K4h1pD9kU",
-      "thumb": "data/thumbs/q2K4h1pD9kU.jpg"
-    },
     {
       "id": "f2J8oI-L7xQ",
       "title": "من راعي السالفة مع أبو أصيل وعبدالعزيز الهديان وعبادي حجّاي",
