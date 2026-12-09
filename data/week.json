@@ -1,16 +1,7 @@
 {
-  "weekOf": "2026-12-08",
-  "rangeLabel": "2 – 8 ديسمبر 2026",
-  "fetchedAt": "2026-12-08T14:25:09.000Z",
+  "weekOf": "2026-12-09",
+  "rangeLabel": "3 – 9 ديسمبر 2026",
+  "fetchedAt": "2026-12-09T16:42:17.359Z",
   "channel": "https://www.youtube.com/@thmanyahexit",
-  "episodes": [
-    {
-      "id": "f2J8oI-L7xQ",
-      "title": "من راعي السالفة مع أبو أصيل وعبدالعزيز الهديان وعبادي حجّاي",
-      "program": "من راعي السالفة",
-      "published": "2026-12-01T15:00:32+00:00",
-      "url": "https://www.youtube.com/watch?v=f2J8oI-L7xQ",
-      "thumb": "data/thumbs/f2J8oI-L7xQ.jpg"
-    }
-  ]
+  "episodes": []
 }
