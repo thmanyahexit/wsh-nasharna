@@ -1,7 +1,16 @@
 {
-  "weekOf": "2026-12-09",
-  "rangeLabel": "3 – 9 ديسمبر 2026",
-  "fetchedAt": "2026-12-09T16:42:17.359Z",
+  "weekOf": "2026-12-10",
+  "rangeLabel": "4 – 10 ديسمبر 2026",
+  "fetchedAt": "2026-12-10T18:09:53.435Z",
   "channel": "https://www.youtube.com/@thmanyahexit",
-  "episodes": []
+  "episodes": [
+    {
+      "id": "lPDorMkOTNQ",
+      "title": "هل السفر يعالج الاحتراق الوظيفي؟",
+      "program": "سري للغاية",
+      "published": "2026-12-10T16:00:20+00:00",
+      "url": "https://www.youtube.com/watch?v=lPDorMkOTNQ",
+      "thumb": "data/thumbs/lPDorMkOTNQ.jpg"
+    }
+  ]
 }
