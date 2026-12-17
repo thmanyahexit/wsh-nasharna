@@ -1,7 +1,7 @@
 {
-  "weekOf": "2026-12-16",
-  "rangeLabel": "10 – 16 ديسمبر 2026",
-  "fetchedAt": "2026-12-16T14:22:11.818Z",
+  "weekOf": "2026-12-17",
+  "rangeLabel": "11 – 17 ديسمبر 2026",
+  "fetchedAt": "2026-12-17T09:48:43.175Z",
   "channel": "https://www.youtube.com/@thmanyahexit",
   "episodes": [
     {
@@ -11,6 +11,14 @@
       "published": "2026-12-10T16:00:20+00:00",
       "url": "https://www.youtube.com/watch?v=lPDorMkOTNQ",
       "thumb": "data/thumbs/lPDorMkOTNQ.jpg"
+    },
+    {
+      "id": "MaiOo7uxAQQ",
+      "title": "تضحّك 1000 واحد في 5 مدن؟",
+      "program": "جولة «صد رد»",
+      "published": "2026-12-16T15:00:24+00:00",
+      "url": "https://www.youtube.com/watch?v=MaiOo7uxAQQ",
+      "thumb": "data/thumbs/MaiOo7uxAQQ.jpg"
     }
   ]
 }
