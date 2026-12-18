@@ -1,17 +1,9 @@
 {
-  "weekOf": "2026-12-17",
-  "rangeLabel": "11 – 17 ديسمبر 2026",
-  "fetchedAt": "2026-12-17T09:48:43.175Z",
+  "weekOf": "2026-12-18",
+  "rangeLabel": "12 – 18 ديسمبر 2026",
+  "fetchedAt": "2026-12-18T09:35:04.751Z",
   "channel": "https://www.youtube.com/@thmanyahexit",
   "episodes": [
-    {
-      "id": "lPDorMkOTNQ",
-      "title": "هل السفر يعالج الاحتراق الوظيفي؟",
-      "program": "سري للغاية",
-      "published": "2026-12-10T16:00:20+00:00",
-      "url": "https://www.youtube.com/watch?v=lPDorMkOTNQ",
-      "thumb": "data/thumbs/lPDorMkOTNQ.jpg"
-    },
     {
       "id": "MaiOo7uxAQQ",
       "title": "تضحّك 1000 واحد في 5 مدن؟",
