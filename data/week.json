@@ -1,16 +1,7 @@
 {
-  "weekOf": "2026-12-23",
-  "rangeLabel": "17 – 23 ديسمبر 2026",
-  "fetchedAt": "2026-12-23T09:58:11.549Z",
+  "weekOf": "2026-12-24",
+  "rangeLabel": "18 – 24 ديسمبر 2026",
+  "fetchedAt": "2026-12-24T10:21:51.244Z",
   "channel": "https://www.youtube.com/@thmanyahexit",
-  "episodes": [
-    {
-      "id": "MaiOo7uxAQQ",
-      "title": "تضحّك 1000 واحد في 5 مدن؟",
-      "program": "جولة «صد رد»",
-      "published": "2026-12-16T15:00:24+00:00",
-      "url": "https://www.youtube.com/watch?v=MaiOo7uxAQQ",
-      "thumb": "data/thumbs/MaiOo7uxAQQ.jpg"
-    }
-  ]
+  "episodes": []
 }
