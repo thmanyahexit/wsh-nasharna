@@ -1,7 +1,16 @@
 {
-  "weekOf": "2026-12-31",
-  "rangeLabel": "25 – 31 ديسمبر 2026",
-  "fetchedAt": "2026-12-31T10:53:46.827Z",
+  "weekOf": "2027-01-01",
+  "rangeLabel": "26 ديسمبر 2026 – 1 يناير 2027",
+  "fetchedAt": "2027-01-01T11:03:24.298Z",
   "channel": "https://www.youtube.com/@thmanyahexit",
-  "episodes": []
+  "episodes": [
+    {
+      "id": "S6zfCAPU2OU",
+      "title": "متى محلات الملابس تنصف السمين؟",
+      "program": "سري للغاية",
+      "published": "2026-12-31T18:30:05+00:00",
+      "url": "https://www.youtube.com/watch?v=S6zfCAPU2OU",
+      "thumb": "data/thumbs/S6zfCAPU2OU.jpg"
+    }
+  ]
 }
